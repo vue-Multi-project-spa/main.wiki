@@ -28,3 +28,14 @@ src
 </pre>
 
 ## components 目录
+主要存放 全局通用的组件，组件是.vue文件。 index.js 是出口
+<pre>
+components
+├── com_a
+├── com_b   
+    ├── b.vue
+    ├── b1.vue
+    ├── ...
+    └── index.vue
+└── index.js
+</pre>
