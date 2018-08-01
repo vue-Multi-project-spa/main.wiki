@@ -15,7 +15,7 @@ src
 ├── utils           // 工具类
 ├── views           // 视图层 主要是首页
 └── main.js         // 入口文件，实例化Vue，注入route，store，directives，filter, component
-<pre>
+</pre>
 ## 子项目src下目录结构
 是一个简单事例，其实项目的组织方式赋予子业务灵活度很高，结构不限于下面的结构
 <pre>
