@@ -27,7 +27,7 @@ src
 └── main.js         // 入口文件（调用全局 注册函数）
 </pre>
 
-## components 目录
+## components文件夹
 主要存放 全局通用的组件，组件是.vue文件。 index.js 是出口
 <pre>
 components
@@ -52,3 +52,12 @@ export {
 }
 
 </pre>
+## components文件夹
+## plugins文件夹
+## filter文件夹
+## directives文件夹
+## routes文件夹
+## service文件夹
+## utils文件夹
+## views文件夹
+## main.js文件
