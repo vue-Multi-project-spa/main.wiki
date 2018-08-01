@@ -52,12 +52,11 @@ export {
 }
 
 </pre>
-## 2. components文件夹
-## 3. plugins文件夹
-## 4. filter文件夹
-## 5. directives文件夹
-## 6. routes文件夹
-## 7. service文件夹
-## 8. utils文件夹
-## 9. views文件夹
-## 10. main.js文件
+## 2.  plugins文件夹
+## 3. filter文件夹
+## 4. directives文件夹
+## 5. routes文件夹
+## 6. service文件夹
+## 7. utils文件夹
+## 8. views文件夹
+## 9. main.js文件
