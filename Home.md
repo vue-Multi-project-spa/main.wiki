@@ -39,3 +39,16 @@ components
     └── index.vue
 └── index.js
 </pre>
+
+### index.js暴露所有组件
+
+<pre>
+import com_a from './com_a'
+import com_b from './com_b'
+
+
+export {
+
+}
+
+</pre>
