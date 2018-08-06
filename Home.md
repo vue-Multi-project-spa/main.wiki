@@ -53,6 +53,8 @@ export {
 
 </pre>
 ## 2.  plugins文件夹
+
+
 ## 3. filter文件夹
 ## 4. directives文件夹
 ## 5. routes文件夹
